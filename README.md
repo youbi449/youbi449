@@ -1,4 +1,4 @@
-### ** Hello there! **  
+### Hello there!   
 
 I'm Ayoub, a **Software Developer** with 6 years of experience, passionate about creating efficient and innovative solutions. 
 
